@@ -1,0 +1,3 @@
+![vending machine](https://www.google.com/imgres?imgurl=https%3A%2F%2F5.imimg.com%2Fdata5%2FGQ%2FAL%2FMY-27552455%2Ftouch-screen-vending-machine-250x250.jpg&imgrefurl=https%3A%2F%2Fwww.indiamart.com%2Fproddetail%2Ftouch-screen-vending-machine-18937713197.html&docid=IqbtQNcjqX6wuM&tbnid=1cwxAvBUl2yC9M%3A&vet=10ahUKEwjanfawu6rkAhXF8HMBHRfaC1cQMwh9KAEwAQ..i&w=250&h=250&bih=754&biw=1536&q=vending%20machine&ved=0ahUKEwjanfawu6rkAhXF8HMBHRfaC1cQMwh9KAEwAQ&iact=mrc&uact=8) 
+ 
+[vending machine](https://youtu.be/jo4g3cONJYU)
