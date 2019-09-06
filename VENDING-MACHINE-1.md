@@ -7,3 +7,5 @@ ABSTRACT -
   *height of coin collector & product dispenser at average                           
     Human height
    *two way voice communication  
+
+   ![BLOCK DIAGRAM OF VENDING MACHINE(RIGHT CLICK TO OPEN IMAGE)](https://github.com/B-division-2019-2020-odd/Repo-10/commit/8d292bf1fde68a79682234b59868c4c7ba9149ed?short_path=39bc6bb#diff-39bc6bb75300817b0c5e2bbd9f94a8f0)
