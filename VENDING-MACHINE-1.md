@@ -13,5 +13,8 @@ ABSTRACT -
         COMPONENTS OF VENDING MACHINE-
 Vending machines are constructed primarily from four major raw materials: galvanized steel, Lexan or other plastic, acrylic powder coatings, and polyurethane insulation.
 
+        LINKS-
+[VIDEO ON VENDING MACHINE](https://youtu.be/BHQBsswUeT0)
+
 
 
