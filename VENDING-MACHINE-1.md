@@ -16,5 +16,45 @@ Vending machines are constructed primarily from four major raw materials: galvan
         LINKS-
 [VIDEO ON VENDING MACHINE](https://youtu.be/BHQBsswUeT0)
 
+[DIY PROJECT](https://howtomechatronics.com/projects/diy-vending-machine-arduino-based-mechatronics-project/)
+
+[COMPONENTS AND PROCEDURE TO MAKE VENDING MACHINE](http://www.madehow.com/Volume-7/Vending-Machine.html)
+
+[TYPES OF VENDING MACHINE](https://en.wikipedia.org/wiki/Vending_machine)
+
+STEP WISE PROCEDURE OF VENDING MACHINE
+
+![FIRST STEP](https://howtomechatronics.com/wp-content/uploads/2017/11/Making-openings-using-a-Jigsaw.jpg)
+   
+     After cutting all panels using the circular saw I continued with making the openings in some of the panels using the inverted jigsaw.
+  Actually a jigsaw can be even used for the previous step in case you don’t have a circular saw. I also used the Jigsaw for cutting the smaller parts which had several cuts. However, note that these are dangerous machines so you need to be very careful when using them
+
+![STEP 2](https://howtomechatronics.com/wp-content/uploads/2017/11/Assembling-the-MDF-boards.jpg)
+
+![STEP 3](https://howtomechatronics.com/wp-content/uploads/2017/11/making-the-rails-for-the-vending-machine.jpg)
+
+
+
+       Using aluminium tubes construct a rail system.
+
+![step 4 ](https://howtomechatronics.com/wp-content/uploads/2017/11/slide-with-bearings-2-diy-vending-machine-project.jpg)
+
+    After inserting the slider in between the tube rails there was a a bit loose.to solve this,reduce the distance between the two rails.Finally using a threaded rod fastened the tube closer to each other.At this point we need to disassemble the rails in order to add other elements to it.
+
+![step  5](https://howtomechatronics.com/wp-content/uploads/2017/11/diy-helical-coil-for-vending-machine.jpg)
+
+
+      After that using a glue gun,secured it to a continuou rotations servo motor.
+
+
+![step 6](https://howtomechatronics.com/wp-content/uploads/2017/11/diy-vending-machine-front-panel.jpg)
+
+   Next is the front door panel which I attached to the vending machine using simple hinges, and for locking it I used a magnetic door catcher. Then I used a  tick acrylic to cover the big front opening, while for the smaller opening on the right side I used a very tin aluminum plate. Here I made 4 holes for the buttons, as well as openings for the coins and the LCD display. I used a drill and a hack saw for making them. Once I attached the electronics parts to the aluminum plate, I attached then to the front door panel using  bolts.
+
+![step 7](https://howtomechatronics.com/wp-content/uploads/2017/11/micro-switches.jpg)
+
+ The coin detector is a simple infrared proximity sensor, so when a coin will pass near it, the sensor will give us a positive feedback.
+ 
+![FINAL STEP](https://howtomechatronics.com/wp-content/uploads/2017/11/Arduino-Vending-Machine-with-carrier-system-768x463.jpg)
 
 
