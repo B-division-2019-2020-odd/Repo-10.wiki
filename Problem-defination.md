@@ -8,19 +8,19 @@
 |--|--|--| 
 |Mode of operation|Automatic|Function|
 |--|--|--|
-|Is it portable|No|Objective|
+|Is it portable|yes|Objective|
 |--|--|--|
-|Size of the machine|3-2-2(feet)|Objective|
+|Size of the machine|3-2-2(feet)|Constraints|
 |--|--|--|
-|Is your product economic|Yes|Objective|
+|Is your vending machine economic|Yes|Objective|
 |--|--|--|
 What is the max weight that a thing can be vend|500gms|constraints|
 |--|--|--|
 |What can be the shape of the  machine|rectangular,square|constraint|
 |--|--|--|
-|Is it safer to use|Yes|Function|
+|Is it safer to use|Yes|Object|
 |--|--|--|
-|Material used for construction of machine|Steel|Objective|
+|Material used for construction of machine|Wood|Objective|
 |--|--|--|
 |Is it fast processing|Yes|Function|
 |--|--|--|
@@ -50,16 +50,16 @@ c.safety
 
 #Problem definition version 1.1
 A vending machine should be easy to use,automatic,portable,safer to use,fast processing which can store and vend only  one item.
-it should display amount.
+it should display amount corresponding to the quantity that buyer needs.
 
 
 
 #Problem definition version 1.2
-A vending machine should be easy to use,automatic,non portable,safer to use,fast processing which can store and vend only  one item.
+A vending machine should be easy to use,automatic,portable,safer to use,fast processing which can store and vend only  one item.
 it should display amount.
-Machine can cost almost Rs.4000,having capacity of 500gms,the shape of machine would be square\rectangular and it must reduce human labour.
-The machine should vend ground nuts and should be child friendly.
+Machine can cost almost Rs.4000,having capacity of max 500gms,the shape of machine would be square\rectangular .
+The machine should vend ground nuts.
 
 #Problem definition version 1.3
-It is easy to use,automatic,non portable,safer to handle;It should automatically display the amount;It would have durability of 4 months;It should dispense ground nut only;it has a size of 3*2*2.
+It is easy to use,automatic, portable,safer to handle;It should automatically display the amount that buyer gives ;It would have durability of 4 months;It should dispense ground nut only;it has a size of 3*2*2.
 It must display amount of the ground nut;It must detect and verify the code of the ground nut;It should be fast vending;It should verify the money which is inserted in it.
