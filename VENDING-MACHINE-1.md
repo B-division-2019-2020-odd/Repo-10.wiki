@@ -58,3 +58,25 @@ STEP WISE PROCEDURE OF VENDING MACHINE
 ![FINAL STEP](https://howtomechatronics.com/wp-content/uploads/2017/11/Arduino-Vending-Machine-with-carrier-system-768x463.jpg)
 
 
+Need statement:
+A grocery shop is facing a problem of human labour and want to install a vending machine in shop which stores,measures and dispense consumables like ground nuts.
+
+
+
+Problem definition:
+A grocery store is facing a problem of a human labour and want to instsll a vending machine that stores,measures & dispense consumables like ground nuts:Which would be done in cost of Rs.4000 & its size should be of 3*2*2 in length, breadth & height respectively.it should be able use easily & sense the money(may be coins or tokens).It should be automatic and ecofriendly. The machine should display and produce the bill receipt of the action that has been carried out.
+
+
+
+Sources of information:
+1)ENCYCLOPEDIA:Vending machine that vends ground nuts
+2)mechatronics.com
+3)Quora
+4)stackexchange.com/electronics
+5)innovation.com
+6)forum.arduino.cc
+7)Engineersgarage.com
+8)forums.adafruit.com
+
+
+
