@@ -44,9 +44,12 @@ c.safety
 1.2# PCC CHART
 |Goals|Portable|User friendly|safety|Score|
 |--|--|--|--|--|
-|Portable|**|0|0|
-|User friendly|1|-|0|1|
+|Portable|**|0|0|0|
+|--|--|--|--|--|
+|User friendly|1|**|0|1|
+|--|--|--|--|--|
 |Safety|1|1|-|2|
+|--|--|--|--|--|
 
 #Problem definition version 1.1
 A vending machine should be easy to use,automatic,portable,safer to use,fast processing which can store and vend only  one item.
