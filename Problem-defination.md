@@ -8,25 +8,25 @@
 |--|--|--| 
 |Mode of operation|Automatic|Function|
 |--|--|--|
-|Is it portable|yes|Objective|
+|Is it portable?|yes|Objective|
 |--|--|--|
 |Size of the machine|3-2-2(feet)|Constraints|
 |--|--|--|
-|Is your vending machine economic|Yes|Objective|
+|Is your vending machine is economic?|Yes|Objective|
 |--|--|--|
-What is the max weight that a thing can be vend|500gms|constraints|
+What is the max quantity of ground nut that can be vend from the machine? |500gms|constraints|
 |--|--|--|
 |What can be the shape of the  machine|rectangular,square|constraint|
 |--|--|--|
-|Is it safer to use|Yes|Object|
+|Is it safer to use?|Yes|Object|
 |--|--|--|
 |Material used for construction of machine|Wood|Objective|
 |--|--|--|
-|Is it fast processing|Yes|Function|
+|Is it fast processing?|Yes|Function|
 |--|--|--|
 |Weight of the vending machine|4 kg|Constraint|
 |--|--|--|
-|How much it would cost|4000Rs|Constraint|
+|How much it would cost?|4000Rs|Constraint|
 |--|--|--|
 |What does machine takes as input|Tokens,coins|Function|
 |--|--|--|
@@ -44,19 +44,19 @@ c.safety
 1.2# PCC CHART
 |Goals|Portable|User friendly|safety|Score|
 |--|--|--|--|--|
-|Portable|-|0|0|0|
+|Portable|**|0|0|
 |User friendly|1|-|0|1|
 |Safety|1|1|-|2|
 
 #Problem definition version 1.1
 A vending machine should be easy to use,automatic,portable,safer to use,fast processing which can store and vend only  one item.
-it should display amount corresponding to the quantity that buyer needs.
+It should display amount corresponding to the quantity that buyer needs.
 
 
 
 #Problem definition version 1.2
 A vending machine should be easy to use,automatic,portable,safer to use,fast processing which can store and vend only  one item.
-it should display amount.
+It should display amount.
 Machine can cost almost Rs.4000,having capacity of max 500gms,the shape of machine would be square\rectangular .
 The machine should vend ground nuts.
 
