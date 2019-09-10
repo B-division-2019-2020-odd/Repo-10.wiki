@@ -18,7 +18,7 @@ What is the max quantity of ground nut that can be vend from the machine? |500gm
 |--|--|--|
 |What can be the shape of the  machine|rectangular,square|constraint|
 |--|--|--|
-|Is it safer to use?|Yes|Object|
+|Is it safer to use?|Yes|Objective|
 |--|--|--|
 |Material used for construction of machine|Wood|Objective|
 |--|--|--|
@@ -48,7 +48,7 @@ c.safety
 |--|--|--|--|--|
 |User friendly|1|**|0|1|
 |--|--|--|--|--|
-|Safety|1|1|-|2|
+|Safety|1|1|**|2|
 |--|--|--|--|--|
 
 #Problem definition version 1.1
