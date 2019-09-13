@@ -66,3 +66,35 @@ Application:They are used in vending machine for dispensing products.
 online market-
 
  [[https://dir.indiamart.com/search.mp?ss=choclate+vending+machine+parts&prdsrc=1&search_type=p][indiaMART]]
+
+local market places-
+
+   1.Eleckzone:Opp to KLE Technological University(BVB COLLEGE), Vidyanagar, Hubli
+
+   2.Tweaklabs:Over exploration lab, KLE Technological University, Hubli
+
+   3.Sunil Electronics:Durgad Bail, Hubli
+
+Cost estimation:
+Material|Cost(Rs)|
+|--|--|
+|Arduino kit|2000|
+|--|--|
+|Micro limit switch|150|
+|--|--|
+|360 continuous rotation servo motor|260|
+|--|--|
+|DC-DC LM2596 BUCK CONVERTER|140|
+|--|--|
+|IR PROXIMITY SENSOR|150|
+|--|--|
+|Stepper motor NEMA17|190|
+|--|--|
+|LCD DISPLAY|800|
+|--|--|
+|Gear motor|150|
+|--|--|
+|other material|250|
+|--|--|
+|total|4080|
+|--|--|
