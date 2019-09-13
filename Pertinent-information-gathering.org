@@ -60,5 +60,6 @@ Principle:A 16×2 LCD means it can display 16 characters per line and there are 
 
 ![LCD DISPLAY](https://www.engineersgarage.com/wp-content/uploads/2019/07/Graphical-LCD-Module-268x170.jpg)
 
-8.Vending motor
-![VENDING MOTOR](https://5.imimg.com/data5/QF/SA/MY-4783585/high-quality-vending-motor-250x250.jpg)
+8.GEAR MOTOR 
+ Principle: An electric motor is a machine which converts electrical energy into mechanical energy.Its action is based on  principle that when current carrying conductor is placed in magnetic field it experiences a mechanical force whose direction is given by Fleming's Left Hand Rule.
+Application:They are used in vending machine for dispensing products.
