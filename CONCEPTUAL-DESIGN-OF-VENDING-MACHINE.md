@@ -5,14 +5,14 @@
 
 
 ## Morphological chart
-|Function|Mean 1|Mean 2|Mean 3|
-|--|--|--|--|
-|Storage|trays|bowls|Funnels|
-|--|--|--|--|
-|Dispensing|Conveyar belt|Computer control boards|Gravity|
-|--|--|--|--|
-|Input unit|Token|Coin|Notes|
-|--|--|--|--|
+|Function|Mean 1|Mean 2|Mean 3|Mean 4|
+|--|--|--|--|--|
+|Storage|trays|bowls|Funnels|Box|
+|--|--|--|--|--|
+|Dispensing|Conveyar belt|Computer control boards|Gravity|DC Motor|
+|--|--|--|--|--|
+|Input unit|Token|Coin|Notes|Cards|
+|--|--|--|--|--|
 
 ![design 1](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/S.jpg)
 ![design 2](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/S3.jpg)
