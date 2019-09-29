@@ -27,3 +27,33 @@ PUGH CHART
 |--|--|--|--|--|--|
 |Total|--|--|--|--|--|
 |--|--|--|--|--|--|
+
+THE BEST CONCEPT SELECTED IS DESIGN 
+
+
+JUSTIFICATIONS
+|DESIGN IDEA NO|OBJECTIVE|SCORE GIVEN|JUSTIFICATION|
+|--|--|--|--|
+|Design idea1|safety|--|--|
+|--|--|--|--|
+|--|ease of use|--|--|
+|--|--|--|--|
+|--|use of standard parts|--|--|
+|--|--|--|--|
+|--|cost|--|--|
+|--|--|--|--|
+|design idea 2|safety|--|--|
+|--|--|--|--|
+|--|ease of use|--|--|
+|--|--|--|--|
+|--|use of standard parts|--|--|
+|--|--|--|--|
+|--|cost|--|--|
+|--|--|--|--|
+|design idea 3|safety|--|--|
+|--|--|--|--|
+|--|ease of use|--|--|
+|--|--|--|--|
+|--|use of standard parts|--|--|
+|--|--|--|--|
+
