@@ -1,5 +1,5 @@
 Weight assigned to the prioritized objectives
-|objectives|weightage|
+|objectives| weightage|
 |--|--|
 |safety|9|
 |--|--|
@@ -9,3 +9,13 @@ Weight assigned to the prioritized objectives
 |--|--|
 |cost|4|
 |--|--|
+
+PUGH CHART
+|objectives| design idea 1|design idea2|design idea3|design idea4|design idea5|
+|safety|--|--|--|--|--|
+|--|--|--|--|--|--|
+|ease of use|--|--|--|--|--|
+|--|--|--|--|--|--|
+|use of standard parts|--|--|--|--|--|
+|cost|--|--|--|--|--|
+|--|--|--|--|--|--|
