@@ -56,4 +56,23 @@ JUSTIFICATIONS
 |--|--|--|--|
 |--|use of standard parts|--|--|
 |--|--|--|--|
+|--|cost|--|--|
+|--|--|--|--|
+|Design idea 4|safety|--|--|
+|--|--|--|--|
+|--|ease of use|--|--|
+|--|--|--|--|
+|--|use of standard parts|--|--|
+|--|--|--|--|
+|--|cost|--|--|
+|--|--|--|--|
+|Design idea 5|safety|--|--|
+|--|--|--|--|
+|--|ease of use|--|--|
+|--|--|--|--|
+|--|use of standard parts|--|--|
+|--|--|--|--|
+|--|cost|--|--|--|
+|--|--|--|--|
+
 
