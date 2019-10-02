@@ -15,6 +15,6 @@
 |--|--|--|--|--|
 
 ![design 1](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/S.jpg)
-![design 2](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/S3.jpg)
+![vending machine](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(6).png)
 ![design 3](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/S4.jpg)
 ![design 4](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/20190918_101636.jpg)
