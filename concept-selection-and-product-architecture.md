@@ -1,13 +1,19 @@
-Weight assigned to the prioritized objectives
+## PRIORITIZED OBJECTIVES
+1.Safety
+2.User  friendly
+3.Use of standard parts
+4.Affordable
+
+## WEIGHTAGE FOR THE STANDARD OBJECTIVE
 |objectives| weightage|
 |--|--|
 |safety|9|
 |--|--|
-|ease of use|7|
+|User friendly|8|
 |--|--|
 |use of standard parts|6|
 |--|--|
-|cost|4|
+|Affordable|5|
 |--|--|
 
 PUGH CHART
