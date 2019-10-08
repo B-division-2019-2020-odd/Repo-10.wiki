@@ -17,22 +17,22 @@
 |--|--|
 
 PUGH CHART
-|objectives| design idea 1|design idea2|design idea3|design idea4|design idea5|
-|--|--|--|--|--|--|
-|safety|--|--|--|--|--|
-|--|--|--|--|--|--|
-|ease of use|--|--|--|--|--|
-|--|--|--|--|--|--|
-|use of standard parts|--|--|--|--|--|
-|--|--|--|--|--|--|
-|cost|--|--|--|--|--|
-|--|--|--|--|--|--|
-|score+|--|--|--|--|--|
-|--|--|--|--|--|--|
-|score-|--|--|--|--|--|
-|--|--|--|--|--|--|
-|Total|--|--|--|--|--|
-|--|--|--|--|--|--|
+|objectives| design idea 1|design idea2|design idea3|design idea4|
+|--|--|--|--|--|
+|safety|++18|datum|+9|-9|
+|--|--|--|--|--|
+|ease of use|+8|datum|+8|-8|
+|--|--|--|--|--|
+|use of standard parts|++12|datum|+6|-6|
+|--|--|--|--|--|
+|cost|+5|datum|-5|-5|
+|--|--|--|--|--|
+|score+|+43|--|+23|0|
+|--|--|--|--|--|
+|score-|0|--|-5|-28|
+|--|--|--|--|--|
+|Total|+43|--|+18|-28|
+|--|--|--|--|--|
 
 THE BEST CONCEPT SELECTED IS DESIGN 
 
