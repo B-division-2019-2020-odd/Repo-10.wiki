@@ -5,7 +5,7 @@
 4.Affordable
 
 ## WEIGHTAGE FOR THE STANDARD OBJECTIVE
-|objectives| weightage|
+|objectives|weightage|
 |--|--|
 |safety|9|
 |--|--|
