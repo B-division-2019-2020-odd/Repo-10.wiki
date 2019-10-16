@@ -6,3 +6,4 @@
 ![justification](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(38).png)
 ![user input](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(16).png)
 ![money validation](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(12).png?raw=true)
+![storage](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(14).png?raw=true)
