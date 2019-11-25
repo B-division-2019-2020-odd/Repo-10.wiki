@@ -3,4 +3,4 @@ a)Sub system name-Dispensing system
 b)Fabrication plan-Acrylic linkages are made from laser cutting ,drilling machine and using nuts and bolts.
 foam sheet is used for supporting the dc motors
 c)Interaction aspect details-
-data interaction-I R sensor after validating the money convey message to the dc motor and dc motor will dispense the ground nut
+data interaction-I R sensor after validating the money, convey message to the dc motor and dc motor will dispense the ground nut packets.
