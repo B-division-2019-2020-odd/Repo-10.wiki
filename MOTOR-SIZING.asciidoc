@@ -1,0 +1,11 @@
+Torque calculation
+T=F*r=f*D/2
+where,
+T=Torque in Nm
+F=Force in N
+D=Diameter of the spring
+F=Friction coefficient of the sliding surface*W
+T=mg*friction coefficient of the sliding surface*D/2
+T=0.2*9.8*0.4*2.5
+T=2Kg cm
+Rated rpm =30 at 12V
