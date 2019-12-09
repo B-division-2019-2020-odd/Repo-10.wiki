@@ -10,5 +10,7 @@ INPUT-
 ![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Untitled%20Diagram%20-%20draw.io%20-%20Google%20Chrome%2009-12-2019%2010_35_03%20(2).png)
 BOM-
 ![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(39).png)
+CIRCUIT DIAGRAM-
+![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot_20191209-104348_2.png)
 
 
