@@ -6,7 +6,7 @@ SPRING     ![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/S
 STORAGE FLOW CHART-
 ![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(38).png)
 INPUT-
-![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/1.png)
+![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(46).png?raw=true)
 ![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(45).png?raw=true)
 BOM-
 ![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot%20(39).png)
