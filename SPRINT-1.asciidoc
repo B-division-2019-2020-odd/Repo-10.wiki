@@ -1,6 +1,18 @@
-Sprint 1 building phase
-a)Sub system name-Dispensing system
+Sprint 1 user input
+a)sub system name-user input
+b)fabrication plan-3 infra red sensors are fixed to the acrylic sheets for sensing the tokens.
+interaction aspect details:
+c)material interaction-Token interacts with I R   sensor.
+.
+Sprint 2 storage  
+a)sub system name-storage subsystem.
+b)fabrication plan-Helically coiled springs are connected to the dc motors.
+c) Interaction aspect details-
+data interaction-IR sensor gives input to the one of the dc motors.
+
+Sprint 3 building phase
+a)Sub system name-Dispensing system.
 b)Fabrication plan-Acrylic linkages are made from laser cutting ,drilling machine and using nuts and bolts.
-foam sheet is used for supporting the dc motors
+foam sheet is used for supporting the dc motors.
 c)Interaction aspect details-
 data interaction-I R sensor after validating the money, convey message to the dc motor and dc motor will dispense the ground nut packets.
