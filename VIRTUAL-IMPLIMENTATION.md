@@ -15,7 +15,9 @@ Bill of materials
 CIRCUIT DIAGRAM-
 dispensing system
 ![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/Screenshot_20191209-104348_2.png)
+user input
 ![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/screenshot45.png?raw=true)
+whole system
 ![](https://github.com/B-division-2019-2020-odd/Repo-10/blob/master/screenshot46.png)
 
 
